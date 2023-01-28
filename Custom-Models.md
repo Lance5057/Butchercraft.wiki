@@ -15,4 +15,4 @@ In this case we'll be changing cow.json. So take the model you made in step 1 an
 If you used custom textures in your model they must also be added to the pack, typically under `textures/models`. Be sure that your model is pointing to the right textures!
 
 ## 4. Add the datapack and run!
-Now take the datapack that you've made (root folder should be called **butchercraft_pack**) and place it in the datapack folder of your world save (You can zip the entire datapack if desired), then run your game. If everything went properly when you place a cow on the meathook it should now show your model instead of the vanilla one!
+Now take the datapack that you've made (root folder should be called `butchercraft_pack` and place it in the datapack folder of your world save (You can zip the entire datapack if desired), then run your game. If everything went properly when you place a cow on the meathook it should now show your model instead of the vanilla one!
